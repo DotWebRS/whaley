@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="initial-scale=1.0">
+    <title>WHALEY</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css" rel="stylesheet">
+</head>
+<body id="body" data-speed="0.4">
+    <div id="loader">
+        <svg class="rotating-loader" width="142" height="141" viewBox="0 0 142 141" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="63.6035" width="14.7917" height="14.7917" fill="white"></rect>
+            <rect x="63.6035" y="125.729" width="14.7917" height="14.7917" fill="white"></rect>
+            <rect x="142" y="62.125" width="14.7917" height="14.7917" transform="rotate(90 142 62.125)" fill="white"></rect>
+            <rect x="16.2715" y="62.125" width="14.7917" height="16.2708" transform="rotate(90 16.2715 62.125)" fill="white"></rect>
+          </svg>
+    </div>
+    <div id="introDiv">
+        <div class="intro-dot">
+        </div>
+    </div>
+<canvas id="canvas" class="webgl"></canvas>
+<nav data-entrance="from-bottom" class="navbar navbar-expand-lg navbar-dark bg-black fixed-top">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+            <img src="./assets/img/logoTransparentWhite.png" alt="WHALEY" id="logo">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
+                <li class="nav-item"><a class="nav-link" href="methodology.html">METHODOLOGY</a></li>
+                <li class="nav-item"><a class="nav-link" href="services.html">SERVICES</a></li>
+                <li class="nav-item"><a class="nav-link" href="stories.html">SUCCESS STORIES</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">ABOUT US</a></li>
+                <li class="nav-item"><a class="nav-link" href="carttrs.html">CAREERS</a></li>
+                <li class="nav-item"><a class="nav-link" href="blog.html">BLOG</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">CONTACT US</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<div class="d-flex align-items-center min-vh-100" id="section1">
+    <div class="container" >
+        <div class="row">
+            <div class="col-md-6 home-part-1">
+                <h1 data-entrance="from-bottom">Riding Digital Waves</h1>
+                <p data-entrance="from-bottom">WHALEY is your devoted partner, committed to driving digital success. With top-notch technology and elite talent, we lead you to triumph in the digital ecosystem. Let's forge success together!</p>
+            </div>
+            <div class="col-md-6"></div>
+
+        </div>
+    </div>
+</div>
+<div class="d-flex align-items-center min-vh-100" id="section2">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 home-part-3">
+                <img data-entrance="from-bottom" src="./assets/img/diamond2.png" alt="diamond" class="diamond-img">
+                <h1 data-entrance="from-bottom">Quality</h1>
+                <p data-entrance="from-bottom">Our dedication to quality sets WHALEY apart, delivering solutions marked by precision, durability and a relentless pursuit of excellence.
+                </p>
+                             
+            </div>
+        </div>
+    </div>
+</div>
+<div class="d-flex align-items-center min-vh-100" id="section3">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6"></div>
+            <div class="col-md-6 home-part-2" data-entrance="from-bottom">
+                <h1 data-entrance="from-bottom">Methodology</h1>
+        
+                <div class="icon-with-text">
+                    <div class="text-content">
+                        <p class="main-text-icon"><b>Define Vision</b></p>
+                        <p><i>Unlocking Possibilities</i></p>
+                    </div>
+                    <img src="./assets/img/DefineVision.png" alt="Define vision" class="icons-part-2">
+                </div>
+        
+                <div class="icon-with-text">
+                    <div class="text-content">
+                        <p class="main-text-icon"><b>Implement Solution</b></p>
+                        <p><i>Bringing Ideas to Life</i></p>
+                    </div>
+                    <img src="./assets/img/Ideas.png" alt="Implement solution" class="icons-part-2">
+                </div>
+        
+                <div class="icon-with-text">
+                    <div class="text-content">
+                        <p class="main-text-icon"><b>Maintain Solution</b></p>
+                        <p><i>Sustaining Excellence</i></p>
+                    </div>
+                    <img src="./assets/img/Maintain.png" alt="Maintain solution" class="icons-part-2">
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="d-flex align-items-center min-vh-100" id="section4">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 home-part-3">
+                <img data-entrance="from-bottom" src="./assets/img/sijalica2.png" alt="diamond" class="diamond-img">
+                <h1 data-entrance="from-bottom">Innovation</h1>
+                <p data-entrance="from-bottom">Chart unexplored territories with ingenious solutions that redefine your digital benchmarks.
+                </p>
+                             
+            </div>
+        </div>
+    </div>
+</div>
+<div class="d-flex align-items-center min-vh-100" id="section5">
+    <div class="container">
+        <div class="row">
+            
+            <div class="col-md-6 home-part-22" data-entrance="from-bottom">
+                <h1 data-entrance="from-bottom">Services</h1>
+        
+                <div class="icon-with-text">
+                    <img src="./assets/img/cloudnative.png" alt="Define vision" class="icons-part-2">
+                    <div class="text-content">
+                        <p class="main-text-icon-2">Cloud Native Consulting</p>
+                        
+                    </div>
+                    
+                </div>
+        
+                <div class="icon-with-text">
+                    <img src="./assets/img/open shift.png" alt="Define vision" class="icons-part-2">
+                    <div class="text-content">
+                        <p class="main-text-icon-2">Open Shift Consulting</p>
+                        
+                    </div>
+                    
+                </div>
+        
+                <div class="icon-with-text">
+                    <img src="./assets/img/modernisation.png" alt="Define vision" class="icons-part-2">
+                    <div class="text-content">
+                        <p class="main-text-icon-2">Software Development and
+                            Modernization</p>
+                        
+                    </div>
+                    
+                </div>
+
+                <div class="icon-with-text">
+                    <img src="./assets/img/data.png" alt="Define vision" class="icons-part-2">
+                    <div class="text-content">
+                        <p class="main-text-icon-2">Data Engineering
+
+                        </p>
+                        
+                    </div>
+                    
+                </div>
+
+            </div>
+            <div class="col-md-6"></div>
+        </div>
+    </div>
+</div>
+<div class="d-flex align-items-center min-vh-100" id="section6">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 home-part-3">
+                <img data-entrance="from-bottom" src="./assets/img/integritet.png" alt="diamond" class="diamond-img">
+                <h1 data-entrance="from-bottom">Integrity</h1>
+                <p data-entrance="from-bottom">At WHALEY, integrity is not just a value, it's our commitment to honesty, transparency and ethical conduct, forming the essence of our professional ethos.
+                </p>
+                             
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="d-flex align-items-center min-vh-100" id="section7">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6"></div>
+            <div class="col-md-6 home-part-2">
+                <h1 data-entrance="from-bottom">Success stories</h1>
+                <p data-entrance="from-bottom">Explore real-life transformations with our happy clients as we reveal the power of turning challenges into success. Each of our clients has a unique journey and a customized approach. These success stories are a witness to our commitment to client satisfaction.
+                </p>
+                <button data-entrance="from-bottom" class="buttonSee">
+                    <a href="./stories.html">
+                      See all stories...
+                      <span>
+                        <img src="https://digitalpresent.io/wp-content/themes/digital-present/src/assets/arrow-right-white.svg" alt="Right arrow">
+                        <img src="https://digitalpresent.io/wp-content/themes/digital-present/src/assets/arrow-right-white.svg" alt="Right arrow">
+                      </span>
+                    </a>
+                  </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="d-flex align-items-center min-vh-100" id="section8">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 home-part-3">
+                <h1 data-entrance="from-bottom">Some of our happy clients</h1>
+               
+                <img data-entrance="from-bottom" src="./assets/img/clients/pabau.jpg" alt="Pabau" class="partners-logos" id="pabau">
+                <img data-entrance="from-bottom" src="./assets/img/clients/podiumLogo.jpg" alt="Podium" class="partners-logos" id="podium">
+                <img data-entrance="from-bottom" src="./assets/img/clients/logo_DM_academy-square.jpg" alt="Data Masters" class="partners-logos" id="datamasters">
+                <img data-entrance="from-bottom" src="./assets/img/clients/posediologo.jpg" alt="Posedio" class="partners-logos" id="posedio">
+            </div>
+        </div>
+    </div>
+</div>
+<div class="d-flex align-items-center bg-white-2 border-b-gradient border-t-gradient min-vh-100">
+    <button class="arrow-left" id="left">&#9664;</button>
+    <div class="container ">
+        <div class="row">
+            <h1 data-entrance="from-bottom" class="references-par bold header-ref">We can talk about our services all day long, but let’s best hear about it from our clients.</h1>
+            <div class="col-md-5 home-part-3-4-5" data-entrance="from-bottom">
+               <img src="./assets/img/comments/William.jpg" alt="img of author" class="image-comments" id="author-img">
+            </div>
+            <div class="col-md-7 home-part-3-4-5 mar-bot-5" data-entrance="from-bottom">
+                <p class="references-par italic" id="text1"> "I have worked with WHALEY for year and a half and my company Pabau has benefited in multiple aspects. They were working on DevOps transformation and we witnessed remarkable improvements in our system’s application and infrastructure. Their expertise improved our system scalability self-healing capabilities and signifcantly accelerated our release cycles. I am impressed by the professionalism and commitment of their team. I am pleased to recommend WHALEY as a reliable partner for businesses seeking to enhance their technological solutions."</p>
+                <p class="references-par bold" id="text2">William Brandham, <br/> Founder & CEO at Pabau</p>
+            </div>
+            
+        </div>
+    </div>
+    <button class="arrow-right" id="right">&#9654;</button>
+</div>
+
+<div class="d-flex align-items-center min-vh-100 black-bg" id="section9">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 home-part-3 top-mar">
+                <img data-entrance="from-bottom" src="./assets/img/peopleFirst.jpg" class="people-first">
+                <h1 data-entrance="from-bottom">Join WHALEY: Where Innovation Meets Opportunity</h1>
+                <p data-entrance="from-bottom">Our team powers our success! Behind every success story at WHALEY stands our talented team, driven by passion and team spirit. We're committed to supporting our colleagues on their journey to excellence, ensuring they thrive not only in their careers but also in their lives outside of work.
+                </p>
+                
+                <button data-entrance="from-bottom" class="buttonSee">
+                    <a href="./carttrs.html">
+                     LEARN MORE...
+                      <span>
+                        <img src="https://digitalpresent.io/wp-content/themes/digital-present/src/assets/arrow-right-white.svg" alt="Right arrow">
+                        <img src="https://digitalpresent.io/wp-content/themes/digital-present/src/assets/arrow-right-white.svg" alt="Right arrow">
+                      </span>
+                    </a>
+                  </button>
+               
+            </div>
+        </div>
+    </div>
+</div>
+<img  src="./assets/img/peoplefirst.png" alt="People first" class="people">
+<div class="d-flex align-items-center min-vh-100 bg-white border-t-gradient">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-9 center home-part-33 top-mar">
+                <h1 data-entrance="from-bottom">WHALEY Technology Stack</h1>
+                <p data-entrance="from-bottom">We continuously evaluate the latest technologies available to create optimal digital solutions. Our team
+                    consists certified digital experts proficient in various technologies. We carefully choose tools from our
+                    technology stack, prioritizing open-source options whenever possible.
+                </p>
+               
+            </div>
+            <div class="col-md-12 home-part-33 contstac">
+                
+                <img data-entrance="from-bottom" src="./assets/img/logomap2.png" alt="stack" class="stack-img">
+                <img data-entrance="from-bottom" src="./assets/img/logomap2.png" alt="stack" class="stack-img">
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="section11">
+    <div class="container-fluid  h-100 black-bg">
+        <div class="row align-items-center">
+            <h1 data-entrance="from-bottom" class="location top-mar">Our locations</h1>
+            <div class="col-md-6 top-mar">
+                <!-- Image -->
+                <!--<img data-entrance="from-bottom" src="./assets/img/london.jpg" alt="London" class="img-fluid">-->
+                <div class="zoom-img">
+                    <img src="./assets/img/london.jpg" alt="London">
+                </div>
+            </div>
+            <div class="col-md-6 top-mar text-left" data-entrance="from-bottom">
+                <!-- Paragraphs -->
+                <h1><b>LONDON</b></h1>
+                <p><i class="fas fa-map-marker-alt"></i> 128 City Road, London EC1V 2NX, UK</p>
+                <p><i class="fas fa-phone-alt"></i> +44 20 4586 7886</p>
+                <p><i class="fas fa-envelope"></i> info@whaley.ai</p>
+            </div>
+            
+            <div class="col-md-6 top-mar text-right" data-entrance="from-bottom">
+                <!-- Paragraphs -->
+                <h1><b>VIENNA</b></h1>
+                <p>Schweidlgasse 34/3/8, Austria <i class="fas fa-map-marker-alt"></i></p>
+                <p>+43 664 5169246 <i class="fas fa-phone-alt"></i></p>
+                <p>info@whaley.ai <i class="fas fa-envelope"></i></p>
+            </div>
+            <div class="col-md-6 top-mar">
+                <!-- Image -->
+                <div class="zoom-img">
+                    <img src="./assets/img/vienna1.jpg" alt="London" class="img-fluid first-image">
+                </div>
+            </div>
+        </div>
+    </div>
+    
+</div>
+<div class="d-flex align-items-center min-vh-100 action">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-9 center home-part-3-4-5">
+                <h1 class="call-to-act"> <b>Ready to elevate your tech journey with us? </b> </h1> 
+                <button  class="buttonSee" id="talktous">
+                    <a href="./contact.html">
+                        Get in touch! 
+                      <span>
+                        <img src="https://digitalpresent.io/wp-content/themes/digital-present/src/assets/arrow-right-white.svg" alt="Right arrow">
+                        <img src="https://digitalpresent.io/wp-content/themes/digital-present/src/assets/arrow-right-white.svg" alt="Right arrow">
+                      </span>
+                    </a>
+                  </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="buttonup" id="buttonup">
+    <i class="fa fa-arrow-up" aria-hidden="true"></i>
+</div>
+
+<div class="container-fluid footerNew">
+    
+    <div class="row">
+        <!-- Imprint Page Column -->
+        <div class="col">
+            <a class="footerText" href="./imprint.html"><p class="footerText">Imprint</p></a>
+            
+        </div>
+
+        <div class="col">
+            <p class="footer">
+                <a href="https://www.instagram.com/whaley_tech/?igsh=MTd0M2JzNXhzc2FrbA%3D%3D" class="favlinks"><i class="fab fa-instagram"></i> </a><!-- Instagram icon -->
+                <a href="https://www.facebook.com/profile.php?id=61554551769951&mibextid=zLoPMf" class="favlinks"><i class="fab fa-facebook"></i> </a>   <!-- Facebook icon -->
+                <a href="https://www.linkedin.com/company/whaley/about/"><i class="fab fa-linkedin" class="favlinks"></i> </a>  <!-- LinkedIn icon -->
+            </p>
+            <p class="footer">© WHALEY TECH LTD – All rights reserved</p>
+        </div>
+
+        <!-- Privacy Policy Column -->
+        <div class="col">
+            <a class="footerText" href="./privatepolicy.html"><p class="text-right footerText">Privacy Policy</p></a>
+            
+        </div>
+    </div>
+</div>
+
+
+<script src="./js/nav.js"></script>
+<script defer="defer" src="./js/bundle.0b05f062dd51d7023263.js"></script>
+<script>
+    document.getElementById("pabau").addEventListener("click", function(){
+        window.open('https://pabau.com/', '_blank');
+    });
+    document.getElementById("podium").addEventListener("click", function(){
+        window.open('https://www.podiumnetwork.com/podiumblog/', '_blank');
+    });
+    document.getElementById("datamasters").addEventListener("click", function(){
+        window.open('https://datamasters.ai/', '_blank');
+    });
+    document.getElementById("posedio").addEventListener("click", function(){
+        window.open('https://www.posedio.com/', '_blank');
+    });
+</script>
+
+<script src="./js/arrowup.js"></script>
+<script src="./js/references.js"></script>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+<script src="./js/slider.js"></script>
+<script src="./js/extractTexts.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
